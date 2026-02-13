@@ -1,0 +1,7 @@
+{
+  "name": "MDRO LTC 5 - Infection Control Hub",
+  "description": "A comprehensive educational platform for healthcare professionals to master infection control, PPE protocols, and MDRO prevention using AI-powered assistance and interactive modules.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
